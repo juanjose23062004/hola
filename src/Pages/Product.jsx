@@ -1,5 +1,6 @@
 import { Link } from "react-router-dom"
 import { Outlet } from "react-router-dom"
+import '../Pages/Product.css'
 const Product = () => {
   return (
     <div>
